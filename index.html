@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio - Queren Gomes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="fotos/star.ico">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header class="menu">
+        <div class="menu-container">
+            <a href="index.html" class="logo">Queren Gomes</a>
+
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#formacao">Formação</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <button onclick="toggleTema()">🌙</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- SOBRE -->
+        <section id="sobre" class="secao destaque sobre-flex">
+            <img src="fotos/queren.jpeg" alt="Minha foto" class="foto">
+
+            <div>
+                <h1>Queren Gomes</h1>
+                <p>
+                    Sou estudante de Tecnologia, apaixonada por arte e tenho dois gatos 
+                    que fazem parte do meu dia a dia.
+                </p>
+                <p>
+                    Busco construir uma carreira sólida na área de TI, com foco em 
+                    aprendizado contínuo e desenvolvimento profissional.
+                </p>
+            </div>
+        </section>
+
+        <!-- FORMAÇÃO -->
+        <section id="formacao" class="secao">
+            <h2>Formação</h2>
+
+            <ul>
+                <li>Ensino Médio Completo</li>
+                <li>Técnico em Informática</li>
+                <li>Engenharia de Software</li>
+                <li>Inglês básico</li>
+            </ul>
+        </section>
+
+        <!-- PORTFÓLIO -->
+        <section id="portfolio" class="secao">
+            <h2>Portfólio</h2>
+
+            <div class="cards">
+
+                <!-- Projeto 1 -->
+                <a href="https://creative-creponne-d4df3e.netlify.app" class="card">
+                    <img src="fotos/coffe.png" alt="Projeto 1">
+                    <h3>Cafezim da Rá</h3>
+                    <p>E-commerce de Café</p>
+                </a>
+
+                <!-- Projeto 2 -->
+                <a href="https://spotifyclone22222.infinityfree.me/?i=1" class="card">
+                    <img src="fotos/microsoft.png" alt="Projeto 2">
+                    <h3>LevMusic</h3>
+                    <p>Clone do Spotify</p>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+
+            <form id="formContato">
+                <input type="text" id="nome" placeholder="Nome">
+                <input type="email" id="email" placeholder="E-mail">
+                <textarea id="mensagem" placeholder="Mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="msg"></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
